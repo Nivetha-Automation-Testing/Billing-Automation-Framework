@@ -1,0 +1,4 @@
+✅ Login Successful
+✅ Inventory Page Opened
+✅ Add Product Popup Opened
+✅ Product Added Successfully

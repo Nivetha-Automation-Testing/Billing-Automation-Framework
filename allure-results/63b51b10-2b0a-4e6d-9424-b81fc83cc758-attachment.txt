@@ -1,0 +1,3 @@
+✅ Login Successful
+✅ Billing Page Opened
+✅ Rice Added Successfully
